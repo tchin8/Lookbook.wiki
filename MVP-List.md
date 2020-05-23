@@ -2,9 +2,9 @@
 
 Lookbook, a Facebook clone, is a social media application that allows users to create their own personalized profile with which they can interact with other users, upload photos, and more. 
 
-## 1. Hosting on Heroku (06/01/2020) 
+**1. Hosting on Heroku (06/01/2020)**
 
-## 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)
+**2. New account creation, login, and guest/demo login (06/02/2020, 2 days)**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (adding friends, upload photos, posts/likes/comments)
