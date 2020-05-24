@@ -4,18 +4,18 @@ Lookbook, a Facebook clone, is a social media application that allows users to c
 
 ### 1. Hosting on Heroku (06/01/2020)
 
-### 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)**
+### 2. New account creation, login, and guest/demo login (06/02/2020, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (adding friends, upload photos, posts/likes/comments)
+* Users can't use certain features without logging in (add friends, upload photos, posts/likes/comments)
 
 ### 3. Profiles (06/04/2020, 2 days)
-* Logged in users can add information to update their profile
+* Logged in users can edit their profile 
 * Users can create posts on their own wall
 
 ### 4. Friending (06/06/2020, 2 days)
-* Users will be able to search and add friends
-* Users may also unfriend another user
+* Users can search and add friends
+* Users can also unfriend another user
 
 ### 5. Comments/Post on each others’ walls (06/08/2020, 2 days)
 * Users can post on each other's walls
@@ -27,7 +27,7 @@ Lookbook, a Facebook clone, is a social media application that allows users to c
 
 ### 7. Production README (06/09/2020, 1 day)
 
-
+---
 ### Bonus: Notifications
 
 ### Bonus: Likes
