@@ -22,8 +22,8 @@ Lookbook, a Facebook clone, is a social media application that allows users to c
 * Users can like others' posts and comments
 
 ### 6. News Feed (06/08/2020, 2 days)
-*
-* Users may toggle between light and dark mode
+* Users can scroll through most recent posts by the user and friends
+* Users can toggle between light and dark mode
 
 ### 7. Production README (06/09/2020, 1 day)
 
@@ -36,7 +36,7 @@ Lookbook, a Facebook clone, is a social media application that allows users to c
 
 ### Bonus: Search
 
-** Bonus: Messaging
+### Bonus: Messaging
 
-** Bonus: Pictures/albums
+### Bonus: Pictures/albums
 
