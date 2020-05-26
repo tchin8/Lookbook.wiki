@@ -11,6 +11,12 @@ column name   | data type     | details
 `gender`      | string        | not null
 `password_digest`| string       | not null, indexed, unique
 `session_token`  | string       | not null
+`bio`           | text       | optional
+`current city`  | string       | optional
+`workplace`     | string       | optional
+`school`        | string       | optional
+`hometown`      | string       | optional
+`relationship_status`  | string       | optional
 `created_at`    | datetime      | not null
 `updated_at`    | datetime      | not null
 * index on `email, unique: true`
@@ -53,6 +59,5 @@ column name   | data type     | details
 `status`        | boolean         | not null 
 `created_at`    | datetime        | not null
 `updated_at`    | datetime        | not null
-* index on `requester_id`
-* index on `requestee_id`
+* index on `[requester_id, requestee_id], unique: true`
 * `requester_id` and `requestee_id` reference `users`
