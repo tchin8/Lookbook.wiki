@@ -27,26 +27,26 @@ column name   | data type     | details
 ------------- |---------------| --------
 `id`          | integer       | not null, primary key
 `author_id`   | integer       | not null, indexed, foreign key
-`wall_id`     | integer       | not null, indexed, foreign key
+`user_id`     | integer       | not null, indexed, foreign key
 `body`        | string        | not null
 `created_at`    | datetime        | not null
 `updated_at`    | datetime        | not null
 * index on `author_id`
-* index on `wall_id`
-* `author_id` and `wall_id` reference `users`
+* index on `user_id`
+* `author_id` and `user_id` reference `users`
 
 ## `comments`
 column name   | data type     | details 
 ------------- |---------------| --------
 `id`          | integer       | not null, primary key
-`author_id`   | integer       | not null, indexed, foreign key
+`user_id`   | integer       | not null, indexed, foreign key
 `post_id`     | integer       | not null, indexed, foreign key
 `parent_comment_id`| integer | optional
 `created_at`    | datetime        | not null
 `updated_at`    | datetime        | not null
-* index on `author_id`
+* index on `user_id`
 * index on `post_id`
-* `author_id` references `users`
+* `user_id` references `users`
 * `post_id` references `posts`
 
 
