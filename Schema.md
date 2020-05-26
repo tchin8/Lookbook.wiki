@@ -61,3 +61,18 @@ column name   | data type     | details
 `updated_at`    | datetime        | not null
 * index on `[requester_id, requestee_id], unique: true`
 * `requester_id` and `requestee_id` reference `users`
+
+
+## `likes`
+column name   | data type     | details 
+------------- |---------------| --------
+`id`          | integer       | not null, primary key
+`user_id`     | integer       | not null, indexed, foreign key
+`post_id`     | integer       | optional
+`comment_id`  | integer       | optional
+`created_at`    | datetime        | not null
+`updated_at`    | datetime        | not null
+* index on `user_id`
+* `user_id` references `users`
+* `post_id` references `posts`
+* `comment_id` references `comments`
