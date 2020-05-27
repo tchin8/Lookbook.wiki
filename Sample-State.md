@@ -118,9 +118,8 @@
     mode: 'dark'/'light',
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    postForm: ["Post cannot be blank"],
-    commentForm: ["Comment cannot be blank"],
+    loginEmail: ["The email you've entered doesn't match any account."],
+    loginPw: ["The password you've entered is incorrect."],
   },
   session: { currentUserId: 18 }
 }
