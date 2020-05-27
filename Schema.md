@@ -41,6 +41,7 @@ column name   | data type     | details
 `id`          | integer       | not null, primary key
 `user_id`   | integer       | not null, indexed, foreign key
 `post_id`     | integer       | not null, indexed, foreign key
+`body`        | string        | not null
 `parent_comment_id`| integer | optional
 `created_at`    | datetime        | not null
 `updated_at`    | datetime        | not null
