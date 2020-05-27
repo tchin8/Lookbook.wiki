@@ -96,18 +96,18 @@
         id: 2,
         userId: 8,
         postId: 1,
-        parentCommentId: 1
+        parentCommentId: 1,
         body: "I went to Thai Villa!",
-        createdAt: "3d" 
+        createdAt: "3d", 
         likerIds: [7]   
       },
       3: {
         id: 3,
         userId: 7,
         postId: 1,
-        parentCommentId: 2
+        parentCommentId: 2,
         body: "Mmm that place looks gooood. I need me some Pad Thai right about now.",
-        createdAt: "2h" 
+        createdAt: "2h",
         likerIds: [8]  
       },
     },
