@@ -12,7 +12,7 @@ column name   | data type     | details
 `password_digest`| string       | not null, indexed, unique
 `session_token`  | string       | not null
 `bio`           | text       | optional
-`current city`  | string       | optional
+`current_city`  | string       | optional
 `workplace`     | string       | optional
 `school`        | string       | optional
 `hometown`      | string       | optional
