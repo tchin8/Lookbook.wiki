@@ -11,7 +11,7 @@ column name   | data type     | details
 `gender`      | string        | not null
 `password_digest`| string       | not null, indexed, unique
 `session_token`  | string       | not null
-`bio`           | text       | optional
+`bio`           | string       | optional
 `current_city`  | string       | optional
 `workplace`     | string       | optional
 `school`        | string       | optional
