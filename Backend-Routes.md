@@ -47,4 +47,4 @@
 * `DELETE /api/posts/:post_id/comments/:comment_id/likes`
   * unlike a comment
 ---
-Note: comments, friend_requests, and likes do not include a `GET` route as this data will be associated with and rendered with a specific post or user.
+Note: comments, friend_requests, and likes do not include a `GET` route as this data will be associated and rendered with a specific post or user.
