@@ -17,20 +17,26 @@
 *  `DELETE /api/session` 
    * log out
 ### `posts`
-* `GET /api/posts/:id` 
-  * returns a post
+* `GET /api/posts` 
+  * returns all posts on newsfeed
 * `POST /api/posts` 
   * create a post
+* `GET /api/users/:user_id/posts` 
+  * returns all posts of a user
+* `GET /api/posts/:id` 
+  * returns a post
 * `PATCH /api/posts/:id` 
   * edit a post 
 * `DELETE /api/posts/:id` 
   * remove a post
 ### `comments`
+* `GET /api/posts/:post_id/comments` 
+  * returns all comments for a post
 * `POST /api/posts/:post_id/comments` 
   * create a comment
-* `PATCH /api/posts/:post_id/comments/:comment_id` 
+* `PATCH /api/comments/:comment_id` 
   * edit a comment 
-* `DELETE /api/posts/:post_id/comments/:comment_id` 
+* `DELETE /api/comments/:comment_id` 
   * remove a comment
 ### `friend_requests`
 * `POST /api/friend_requests`
@@ -42,9 +48,9 @@
   * like a post
 * `DELETE /api/posts/:post_id/likes`
   * unlike a post
-* `POST /api/posts/:post_id/comments/:comment_id/likes`
+* `POST /api/comments/:comment_id/likes`
   * like a comment
-* `DELETE /api/posts/:post_id/comments/:comment_id/likes`
+* `DELETE /api/comments/:comment_id/likes`
   * unlike a comment
 ---
-Note: comments, friend_requests, and likes do not include a `GET` route as this data will be associated and rendered with a specific post or user.
+Note: friend_requests, and likes do not include a `GET` route as this data will be associated and rendered with a specific post or user.
