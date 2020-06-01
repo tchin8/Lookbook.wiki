@@ -8,9 +8,21 @@ Our components are organized as follows:
 
 The follow routes, defined in `App`, will render components below `NavBar`.
 * `/`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
+  * `Splash`
+    * `LoginForm`
+    * `SignupForm`
+  * `Newsfeed`
+    * `PostForm` - appears in a modal
+    * `PostsIndex`
+      * `PostsIndexItem`
+        *  `PostEditForm` - appears in a modal
+        *  `CommentsIndex`
+           *  `CommentsIndexItem`
+           *  `EditCommentForm`
+        *  `CommentForm`
+     * `Shortcuts` - left nav bar
+        * `Footer`
+     * `OnlineFriends` - right nav bar
 * `/users/:userId`
   * `ProfileComponent`
   * `Details`
@@ -29,18 +41,6 @@ The follow routes, defined in `App`, will render components below `NavBar`.
          *  `CommentsIndexItem`
          *  `EditCommentForm`
       *  `CommentForm`
-* `/newsfeed`
-  * `PostForm` - appears in a modal
-  * `PostsIndex`
-    * `PostsIndexItem`
-      *  `PostEditForm` - appears in a modal
-      *  `CommentsIndex`
-         *  `CommentsIndexItem`
-         *  `EditCommentForm`
-      *  `CommentForm`
-  * `Shortcuts` - left nav bar
-    * `Footer`
-  * `OnlineFriends` - right nav bar
 * `/posts/:postId`
   * `PostIndexItem`
     *  `CommentsIndex`
