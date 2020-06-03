@@ -1,5 +1,7 @@
 Welcome to the Lookbook wiki!
 
+Click [here](https://lookbook-aa.herokuapp.com/) to launch Lookbook.
+
 # Lookbook Design Documents
 
 * [MVP List](https://github.com/tchin8/Lookbook/wiki/mvp-list)
