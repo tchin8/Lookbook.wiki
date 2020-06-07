@@ -19,7 +19,7 @@ Lookbook, a Facebook clone, is a social media application that allows users to c
 
 ### 5. Comments/Post on each others’ walls (06/08/2020, 2 days)
 * Users can post on each other's walls
-* Users can like others' posts and comments
+* Users can comment on posts
 
 ### 6. News Feed (06/08/2020, 2 days)
 * Users can scroll through most recent posts by the user and friends
